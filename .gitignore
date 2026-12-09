@@ -1,0 +1,28 @@
+# ROS 2 build & install artifacts
+build/
+install/
+log/
+
+# IDE configurations & temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Evaluator & submission artifacts
+*.mcap
+evaluator.log
+result/
+result.zip
+result-SC-*
+backup_*/
+SC-*/
+SC#*.zip
+src/*.png
